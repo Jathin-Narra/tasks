@@ -175,4 +175,5 @@ if __name__ == "__main__":
         'Fuel_Type': 'Electric'
     }
     price_3 = predict_new_car_price(trained_model, new_car_3)
+
     print(f"Predicted price for New Tesla (1 yr, 5k km): ${price_3:,.2f}")
